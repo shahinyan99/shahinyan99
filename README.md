@@ -1,31 +1,56 @@
 # Hi, I'm Andranik Shahinyan 👋
 
-### Software Engineer | Python | PHP/Yii2 | Backend Development
+### Software Engineering Intern | Backend Development | Python & PHP
 
-I'm a Software Engineering professional and Master's student in Information Systems Development, interested in building reliable software and solving engineering problems.
+I'm a software engineering intern and Master's student in Information Systems Development, interested in backend engineering, software architecture, and building reliable software.
 
-Currently working as a Technical Engineering Intern at **Synopsys**, contributing to internal web application development.
+Currently working at **Synopsys**, contributing to the development and maintenance of an internal web application.
 
 ### 💻 Technical Skills
 
-- **Languages:** Python, PHP, C
-- **Backend:** FastAPI (learning), Yii2
-- **Databases:** PostgreSQL, SQL
-- **Tools:** Git, Linux, Docker, Perforce
-- **Core Concepts:** Data Structures & Algorithms, OOP, Object-Oriented Design, Operating Systems
+**Programming Languages**
+- Python
+- PHP
+- C
+
+**Backend Development**
+- Yii2
+- FastAPI (currently learning)
+
+**Databases**
+- PostgreSQL
+- SQL
+
+**Tools & Environment**
+- Git
+- Linux
+- Perforce
+
+**Computer Science**
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Operating Systems
+- Computer Architecture
+- Software Design
+
+### 💼 Experience
+
+**Technical Engineering Intern — Synopsys**
+
+Working on an internal web application, contributing to backend and web application functionality using PHP, Yii2, JavaScript, and PostgreSQL.
 
 ### 🎓 Education
 
-- **MSc in Information Systems Development** — National Academy of Sciences of Armenia
-- **BSc in Economics** — Armenian State University of Economics
-- **Atlas Learning Program** — Picsart Academy
+- **MSc in Information Systems Development** — National Academy of Sciences of Armenia (2025–2027)
+- **BSc in Economics** — Armenian State University of Economics (2019–2023)
+- **Atlas Learning Program** — Picsart Academy (2023–2025)
 
-### 🚀 Interests
+### 🚀 Areas of Interest
 
 - Backend Engineering
 - Software Architecture
-- Algorithms and Data Structures
 - System Programming
+- Algorithms and Data Structures
 
 ### 📫 Connect with me
 
