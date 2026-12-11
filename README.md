@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Andranik Shahinyan 👋
 
-<!--
-**shahinyan99/shahinyan99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Python | PHP/Yii2 | Backend Development
 
-Here are some ideas to get you started:
+I'm a Software Engineering professional and Master's student in Information Systems Development, interested in building reliable software and solving engineering problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as a Technical Engineering Intern at **Synopsys**, contributing to internal web application development.
+
+### 💻 Technical Skills
+
+- **Languages:** Python, PHP, C
+- **Backend:** FastAPI (learning), Yii2
+- **Databases:** PostgreSQL, SQL
+- **Tools:** Git, Linux, Docker, Perforce
+- **Core Concepts:** Data Structures & Algorithms, OOP, Object-Oriented Design, Operating Systems
+
+### 🎓 Education
+
+- **MSc in Information Systems Development** — National Academy of Sciences of Armenia
+- **BSc in Economics** — Armenian State University of Economics
+- **Atlas Learning Program** — Picsart Academy
+
+### 🚀 Interests
+
+- Backend Engineering
+- Software Architecture
+- Algorithms and Data Structures
+- System Programming
+
+### 📫 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/andranik-shahinyan99/)
